@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Disney Classics | Favorite Collection - Gallery</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="CSS/styles.css" />
+  <link rel="stylesheet" href="CSS/home.css" />
+</head>
+
+<body>
+  <!-- TOP igual que las otras páginas -->
+  <div class="main-wrapper">
+    <section class="title-section">
+      <div class="title-background"></div>
+      <div class="title-overlay"></div>
+
+      <h1 class="main-title">DISNEY<br>CLASSICS</h1>
+      <div class="title-subtitle">FAVORITE COLLECTION</div>
+    </section>
+
+    <div class="icons-row">
+      <a href="index.html" class="icon-item">
+        <div class="icon-circle"><i class="fas fa-home"></i></div>
+        <span class="icon-name">Home</span>
+      </a>
+
+      <a href="disney.html" class="icon-item">
+        <div class="icon-circle"><i class="fas fa-film"></i></div>
+        <span class="icon-name">Collection</span>
+      </a>
+
+      <a href="videos.html" class="icon-item">
+        <div class="icon-circle"><i class="fas fa-video"></i></div>
+        <span class="icon-name">Videos</span>
+      </a>
+
+      <a href="contacto.html" class="icon-item" aria-current="page">
+        <div class="icon-circle"><i class="fas fa-images"></i></div>
+        <span class="icon-name">Gallery</span>
+      </a>
+    </div>
+  </div>
+
+  <main class="page">
+    <section class="panel">
+      <h2 class="panel-title" style="text-align:center;">Gallery</h2>
+      <p class="panel-desc" style="max-width: 900px; margin: 10px auto 18px; line-height: 1.65; text-align:center;">
+        Una galería con mis fotos. Haz clic para verlas en grande y desliza (swipe) para cambiar.
+      </p>
+
+      <!-- GRID -->
+      <div class="gallery-clean">
+        <button class="gcard" type="button" data-src="IMG/gallery/disney1.jpeg" data-title="Disney 1">
+          <img src="IMG/gallery/disney1.jpeg" alt="Disney 1">
+          <span class="gcap">Disney 1</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney2.jpeg" data-title="Disney 2">
+          <img src="IMG/gallery/disney2.jpeg" alt="Disney 2">
+          <span class="gcap">Disney 2</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney3.jpeg" data-title="Disney 3">
+          <img src="IMG/gallery/disney3.jpeg" alt="Disney 3">
+          <span class="gcap">Disney 3</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney4.jpeg" data-title="Disney 4">
+          <img src="IMG/gallery/disney4.jpeg" alt="Disney 4">
+          <span class="gcap">Disney 4</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney5.jpeg" data-title="Disney 5">
+          <img src="IMG/gallery/disney5.jpeg" alt="Disney 5">
+          <span class="gcap">Disney 5</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney6.jpeg" data-title="Disney 6">
+          <img src="IMG/gallery/disney6.jpeg" alt="Disney 6">
+          <span class="gcap">Disney 6</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney7.jpeg" data-title="Disney 7">
+          <img src="IMG/gallery/disney7.jpeg" alt="Disney 7">
+          <span class="gcap">Disney 7</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney8.jpeg" data-title="Disney 8">
+          <img src="IMG/gallery/disney8.jpeg" alt="Disney 8">
+          <span class="gcap">Disney 8</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney9.jpeg" data-title="Disney 9">
+          <img src="IMG/gallery/disney9.jpeg" alt="Disney 9">
+          <span class="gcap">Disney 9</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney10.jpeg" data-title="Disney 10">
+          <img src="IMG/gallery/disney10.jpeg" alt="Disney 10">
+          <span class="gcap">Disney 10</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney11.jpeg" data-title="Disney 11">
+          <img src="IMG/gallery/disney11.jpeg" alt="Disney 11">
+          <span class="gcap">Disney 11</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney12.jpeg" data-title="Disney 12">
+          <img src="IMG/gallery/disney12.jpeg" alt="Disney 12">
+          <span class="gcap">Disney 12</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney13.jpeg" data-title="Disney 13">
+          <img src="IMG/gallery/disney13.jpeg" alt="Disney 13">
+          <span class="gcap">Disney 13</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney14.jpeg" data-title="Disney 14">
+          <img src="IMG/gallery/disney14.jpeg" alt="Disney 14">
+          <span class="gcap">Disney 14</span>
+        </button>
+
+        <button class="gcard" type="button" data-src="IMG/gallery/disney15.jpeg" data-title="Disney 15">
+          <img src="IMG/gallery/disney15.jpeg" alt="Disney 15">
+          <span class="gcap">Disney 15</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX (Swipe + Prev/Next) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox__backdrop" data-close="1"></div>
+
+    <div class="lightbox__content" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+      <button class="lightbox__close" type="button" data-close="1" aria-label="Cerrar">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <button class="lightbox__nav lightbox__nav--prev" type="button" id="lbPrev" aria-label="Anterior">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+
+      <button class="lightbox__nav lightbox__nav--next" type="button" id="lbNext" aria-label="Siguiente">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+
+      <div class="lightbox__title" id="lightboxTitle"></div>
+
+      <div class="lightbox__stage" id="lbStage">
+        <img id="lightboxImg" alt="Imagen ampliada">
+      </div>
+
+      <div class="lightbox__counter" id="lbCounter"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>Disney Classics | Favorite Collection — Practica Final</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="disney.html">Disney</a>
+        <a href="videos.html">Videos</a>
+        <a href="contacto.html">Gallery</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function(){
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lightboxImg");
+    const lbTitle = document.getElementById("lightboxTitle");
+    const lbCounter = document.getElementById("lbCounter");
+    const btnPrev = document.getElementById("lbPrev");
+    const btnNext = document.getElementById("lbNext");
+    const stage = document.getElementById("lbStage");
+
+    const cards = Array.from(document.querySelectorAll(".gcard"));
+    const items = cards.map((btn) => ({
+      src: btn.getAttribute("data-src"),
+      title: btn.getAttribute("data-title") || ""
+    }));
+
+    let currentIndex = 0;
+
+    function render(){
+      const it = items[currentIndex];
+      lbImg.src = it.src;
+      lbTitle.textContent = it.title;
+      lbCounter.textContent = (currentIndex + 1) + " / " + items.length;
+
+      const many = items.length > 1;
+      btnPrev.style.display = many ? "" : "none";
+      btnNext.style.display = many ? "" : "none";
+    }
+
+    function openAt(index){
+      currentIndex = index;
+      render();
+      lb.classList.add("is-open");
+      lb.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox(){
+      lb.classList.remove("is-open");
+      lb.setAttribute("aria-hidden", "true");
+      lbImg.src = "";
+      document.body.style.overflow = "";
+    }
+
+    function prev(){
+      currentIndex = (currentIndex - 1 + items.length) % items.length;
+      render();
+    }
+
+    function next(){
+      currentIndex = (currentIndex + 1) % items.length;
+      render();
+    }
+
+    // Click en tarjetas
+    cards.forEach((btn, idx) => {
+      btn.addEventListener("click", () => openAt(idx));
+    });
+
+    // Botones
+    btnPrev.addEventListener("click", prev);
+    btnNext.addEventListener("click", next);
+
+    // Cerrar por backdrop o botón
+    lb.addEventListener("click", (e) => {
+      if (e.target && e.target.getAttribute("data-close") === "1") closeLightbox();
+    });
+
+    // Teclado
+    document.addEventListener("keydown", (e) => {
+      if (!lb.classList.contains("is-open")) return;
+
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") prev();
+      if (e.key === "ArrowRight") next();
+    });
+
+    // Swipe (touch)
+    let startX = 0;
+    let startY = 0;
+    let isTouching = false;
+
+    stage.addEventListener("touchstart", (e) => {
+      if (!lb.classList.contains("is-open")) return;
+      if (!e.touches || e.touches.length !== 1) return;
+
+      isTouching = true;
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+    }, { passive: true });
+
+    stage.addEventListener("touchend", (e) => {
+      if (!isTouching) return;
+      isTouching = false;
+
+      const touch = e.changedTouches && e.changedTouches[0];
+      if (!touch) return;
+
+      const dx = touch.clientX - startX;
+      const dy = touch.clientY - startY;
+
+      // si es más vertical que horizontal, no es swipe
+      if (Math.abs(dy) > Math.abs(dx)) return;
+
+      const threshold = 45;
+      if (dx > threshold) prev();
+      else if (dx < -threshold) next();
+    }, { passive: true });
+
+  })();
+  </script>
+
+  <script src="JS/app.js"></script>
+</body>
+</html>

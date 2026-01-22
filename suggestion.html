@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Disney Classics | Favorite Collection - Sugerencias</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="CSS/styles.css" />
+  <link rel="stylesheet" href="CSS/home.css" />
+</head>
+
+<body class="page-suggestions">
+  <div class="main-wrapper">
+    <section class="title-section">
+      <div class="title-background"></div>
+      <div class="title-overlay"></div>
+
+      <h1 class="main-title">DISNEY<br>CLASSICS</h1>
+      <div class="title-subtitle">FAVORITE COLLECTION</div>
+    </section>
+
+    <div class="icons-row">
+      <a href="index.html" class="icon-item">
+        <div class="icon-circle"><i class="fas fa-home"></i></div>
+        <span class="icon-name">Home</span>
+      </a>
+
+      <a href="disney.html" class="icon-item">
+        <div class="icon-circle"><i class="fas fa-film"></i></div>
+        <span class="icon-name">Collection</span>
+      </a>
+
+      <a href="videos.html" class="icon-item">
+        <div class="icon-circle"><i class="fas fa-video"></i></div>
+        <span class="icon-name">Videos</span>
+      </a>
+
+      <a href="suggestions.html" class="icon-item">
+        <div class="icon-circle"><i class="fas fa-wand-magic-sparkles"></i></div>
+        <span class="icon-name">Suggest</span>
+      </a>
+    </div>
+  </div>
+
+  <main class="page">
+    <section class="panel">
+      <h2 class="panel-title">Sugerencias</h2>
+      <p class="panel-desc">Escribe tu película favorita de la infancia y qué te apetece ver hoy.</p>
+
+      <form class="form" action="#" method="post">
+        <div class="contact-layout contact-layout--center">
+          <div class="panel">
+            <h3 class="panel-title">Tu info</h3>
+            <p class="panel-desc">Email opcional. Todo lo demás es libre.</p>
+
+            <div class="form-row">
+              <label class="label" for="name">Nombre</label>
+              <input class="input" id="name" name="name" type="text" placeholder="Tu nombre" required />
+            </div>
+
+            <div class="form-row">
+              <label class="label" for="email">Email (opcional)</label>
+              <input class="input" id="email" name="email" type="email" placeholder="nombre@correo.com" />
+            </div>
+
+            <div class="form-row">
+              <label class="label" for="childhood">¿Cuál fue tu peli favorita de la infancia?</label>
+              <input class="input" id="childhood" name="childhood" type="text" placeholder="Ej: The Lion King, Bambi..." />
+            </div>
+
+            <div class="form-row">
+              <label class="label" for="today">¿Qué te apetece ver hoy?</label>
+              <textarea class="input textarea" id="today" name="today" placeholder="Ej: algo divertido, algo emotivo, algo con música..."></textarea>
+            </div>
+
+            <div class="form-row">
+              <label class="label" for="suggest">Si pudieras elegir una peli Disney ahora, ¿cuál te gustaría que te recomiende?</label>
+              <input class="input" id="suggest" name="suggest" type="text" placeholder="Ej: aventura / musical / clásica / lo que sea..." />
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">
+                <i class="fas fa-paper-plane" style="margin-right:10px;"></i>
+                Enviar
+              </button>
+              <button class="btn btn-ghost" type="reset">Limpiar</button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>Disney Classics | Favorite Collection — Practica Final</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="disney.html">Disney</a>
+        <a href="videos.html">Videos</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
